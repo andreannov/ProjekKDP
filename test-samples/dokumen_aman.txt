@@ -1,0 +1,6 @@
+Dokumen Uji Bersih - SentinelGuard
+Tanggal: 2026
+Status: Normal
+
+File ini adalah dokumen teks biasa tanpa pola mencurigakan, digunakan sebagai pembanding (hasil harus Aman / Skor 0).
+

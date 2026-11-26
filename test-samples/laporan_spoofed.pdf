@@ -1,0 +1,5 @@
+MZ--SIMULASI-HEADER-PE-BUKAN-EXECUTABLE-ASLI--
+File ini sengaja diawali 2 huruf "MZ" (magic bytes Windows PE) namun berekstensi .pdf.
+Tujuannya untuk menguji aturan HEU-301 (File Header / Magic Bytes Spoofing) pada SentinelGuard.
+File ini 100% aman dan hanya berisi teks biasa.
+
